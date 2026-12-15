@@ -109,10 +109,10 @@
             z-index: 10;
         }
 
-        /* Latar Belakang Geometri Ungu-Biru Gelap (Mengikut Imej Rujukan) */
+        /* Latar Belakang Geometri Ungu-Biru Gelap */
         .custom-purple-bg {
             background-color: #160A4A;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080' viewBox='0 0 1920 1080' preserveAspectRatio='xMidYMid slice'%3E%3Cdefs%3E%3ClinearGradient id='bgGrad' x1='0%25' y1='0%25' x2='0%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236B238E'/%3E%3Cstop offset='45%25' stop-color='%23391370'/%3E%3Cstop offset='100%25' stop-color='%23100A47'/%3E%3C/linearGradient%3E%3ClinearGradient id='hexGrad' x1='0%25' y1='0%25' x2='100%25' y2='0%25'%3E%3Cstop offset='0%25' stop-color='%23ffffff' stop-opacity='0.09'/%3E%3Cstop offset='85%25' stop-color='%23ffffff' stop-opacity='0.01'/%3E%3Cstop offset='100%25' stop-color='%23ffffff' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1920' height='1080' fill='url(%23bgGrad)'/%3E%3C!-- Separa Bulatan & Bingkai Ungu Neon Kiri --%3E%3Ccircle cx='-60' cy='540' r='430' fill='%23ffffff' fill-opacity='0.05'/%3E%3Crect x='-10' y='115' width='380' height='845' fill='none' stroke='%239342FF' stroke-width='3'/%3E%3C!-- Bentuk Heksagon Geometri Kanan --%3E%3Cpolygon points='1030,-40 1920,-40 1920,390 1180,390 875,80' fill='url(%23hexGrad)'/%3E%3Cpolygon points='1590,230 1920,230 1920,845 1590,845 1285,537' fill='url(%23hexGrad)'/%3E%3Cpolygon points='1180,695 1920,695 1920,1120 1030,1120 875,1005' fill='url(%23hexGrad)'/%3E%3C/svg%3E");
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080' viewBox='0 0 1920 1080' preserveAspectRatio='xMidYMid slice'%3E%3Cdefs%3E%3ClinearGradient id='bgGrad' x1='0%25' y1='0%25' x2='0%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236B238E'/%3E%3Cstop offset='45%25' stop-color='%23391370'/%3E%3Cstop offset='100%25' stop-color='%23100A47'/%3E%3C/linearGradient%3E%3ClinearGradient id='hexGrad' x1='0%25' y1='0%25' x2='100%25' y2='0%25'%3E%3Cstop offset='0%25' stop-color='%23ffffff' stop-opacity='0.09'/%3E%3Cstop offset='85%25' stop-color='%23ffffff' stop-opacity='0.01'/%3E%3Cstop offset='100%25' stop-color='%23ffffff' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1920' height='1080' fill='url(%23bgGrad)'/%3E%3Ccircle cx='-60' cy='540' r='430' fill='%23ffffff' fill-opacity='0.05'/%3E%3Crect x='-10' y='115' width='380' height='845' fill='none' stroke='%239342FF' stroke-width='3'/%3E%3Cpolygon points='1030,-40 1920,-40 1920,390 1180,390 875,80' fill='url(%23hexGrad)'/%3E%3Cpolygon points='1590,230 1920,230 1920,845 1590,845 1285,537' fill='url(%23hexGrad)'/%3E%3Cpolygon points='1180,695 1920,695 1920,1120 1030,1120 875,1005' fill='url(%23hexGrad)'/%3E%3C/svg%3E");
             background-size: cover;
             background-position: center;
             background-attachment: fixed;
@@ -329,36 +329,29 @@
 
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
                 
-                <!-- Poster SOP Makmal (7 Kolum) -->
-                <div class="lg:col-span-7 bg-white/95 rounded-3xl p-6 sm:p-7 border border-amber-200/80 shadow-sm space-y-4">
-                    <div class="flex items-center justify-between pb-3 border-b border-amber-100">
+                <!-- Poster SOP OSH Bengkel/Makmal (7 Kolum - Paparan Imej Poster) -->
+                <div class="lg:col-span-7 bg-white/95 rounded-3xl p-5 sm:p-6 border border-amber-200/80 shadow-sm space-y-4">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-amber-100">
                         <div class="flex items-center gap-3">
-                            <span class="w-3 h-3 rounded-full bg-amber-500"></span>
-                            <h3 class="font-black text-slate-800 text-sm sm:text-base uppercase tracking-tight">SOP Am Keselamatan Makmal</h3>
+                            <span class="w-3 h-3 rounded-full bg-amber-500 shrink-0"></span>
+                            <div>
+                                <h3 class="font-black text-slate-800 text-sm sm:text-base uppercase tracking-tight">SOP AM KESELAMATAN & KESIHATAN BENGKEL/MAKMAL</h3>
+                                <p class="text-[11px] text-slate-400 font-semibold">Klik pada poster untuk paparan skrin penuh</p>
+                            </div>
                         </div>
-                        <span class="text-[11px] font-bold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-1 rounded-full">Wajib Dipatuhi</span>
+                        <span class="text-[11px] font-bold text-amber-800 bg-amber-100/80 border border-amber-300 px-3 py-1 rounded-full shrink-0 self-start sm:self-center">Wajib Dipatuhi</span>
                     </div>
 
-                    <div class="space-y-3 text-xs sm:text-sm text-slate-600">
-                        <div class="flex items-start gap-3 p-3 rounded-2xl bg-amber-50/50">
-                            <span class="w-6 h-6 rounded-xl bg-amber-100 text-amber-800 font-black text-xs flex items-center justify-center shrink-0">1</span>
-                            <p>Mendapatkan kebenaran daripada pensyarah/pegawai makmal sebelum menggunakan sebarang mesin, peralatan dan bahan kimia.</p>
-                        </div>
-                        <div class="flex items-start gap-3 p-3 rounded-2xl bg-amber-50/50">
-                            <span class="w-6 h-6 rounded-xl bg-amber-100 text-amber-800 font-black text-xs flex items-center justify-center shrink-0">2</span>
-                            <p>Sentiasa memakai Personal Protective Equipment (PPE) seperti kot makmal, kasut bertutup dan cermin mata keselamatan semasa sesi amali dijalankan.</p>
-                        </div>
-                        <div class="flex items-start gap-3 p-3 rounded-2xl bg-amber-50/50">
-                            <span class="w-6 h-6 rounded-xl bg-amber-100 text-amber-800 font-black text-xs flex items-center justify-center shrink-0">3</span>
-                            <p>Dilarang keras makan, minum, atau bergurau senda semasa berada di dalam makmal.</p>
-                        </div>
-                        <div class="flex items-start gap-3 p-3 rounded-2xl bg-amber-50/50">
-                            <span class="w-6 h-6 rounded-xl bg-amber-100 text-amber-800 font-black text-xs flex items-center justify-center shrink-0">4</span>
-                            <p>Pastikan persekitaran meja kerja sentiasa berada dalam keadaan bersih, kemas dan teratur sebelum serta selepas digunakan.</p>
-                        </div>
-                        <div class="flex items-start gap-3 p-3 rounded-2xl bg-amber-50/50">
-                            <span class="w-6 h-6 rounded-xl bg-amber-100 text-amber-800 font-black text-xs flex items-center justify-center shrink-0">5</span>
-                            <p>Laporkan sebarang kemalangan, kecederaan atau kerosakan alatan kepada pensyarah dengan serta-merta tanpa berlengah.</p>
+                    <!-- Paparan Imej Poster SOP -->
+                    <div class="relative group rounded-2xl overflow-hidden border border-amber-200 bg-amber-50/40 shadow-xs cursor-pointer" onclick="openSopLightbox()">
+                        <img id="sop-poster-img"
+                             src="SOP-OSH_Bengkel-Makmal_2.jpg"
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x1130/FEF08A/1E293B?text=POSTER+SOP+OSH+BENGKEL+%26+MAKMAL%0A(Sila+Pastikan+Fail+SOP-OSH_Bengkel-Makmal_2.jpg+Berada+Dalam+Folder+Sama)';"
+                             alt="Prosedur Operasi Standard (SOP) Am Keselamatan dan Kesihatan di Bengkel/Makmal"
+                             class="w-full h-auto object-contain rounded-xl group-hover:scale-[1.01] transition duration-300">
+                        <div class="absolute bottom-3 right-3 bg-slate-900/80 backdrop-blur-md text-white text-xs font-bold px-3.5 py-2 rounded-xl shadow-md flex items-center gap-2 opacity-90 group-hover:opacity-100 transition">
+                            <i class="fa-solid fa-magnifying-glass-plus text-amber-400"></i>
+                            <span>Besarkan Poster</span>
                         </div>
                     </div>
                 </div>
@@ -503,7 +496,7 @@
                         <p id="label-sesi-jadual" class="text-xs text-purple-700 font-bold">(Klik Tab di Bahagian Bawah Jadual)</p>
                     </div>
 
-                    <!-- Butang Segerak Semula & Buka Penuh -->
+                    <!-- Butang Segerak Semula -->
                     <div class="flex items-center gap-2 self-start sm:self-center">
                         <button onclick="reloadUserTimetableEmbed()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-2xl bg-purple-50 hover:bg-purple-100 text-purple-700 text-xs font-bold border border-purple-200/60 shadow-xs transition active:scale-95" title="Muat semula paparan terkini Google Sheets">
                             <span id="sync-dot" class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
@@ -513,7 +506,7 @@
                     </div>
                 </div>
 
-                <!-- Paparan Langsung Google Sheets Berserta Tab Sebenar (Native Crisp 100% Width) -->
+                <!-- Paparan Langsung Google Sheets Berserta Tab Sebenar -->
                 <div id="user-gsheet-wrapper" class="rounded-3xl overflow-hidden border border-purple-100 bg-white shadow-xs w-full">
                     <iframe id="user-gsheet-timetable-iframe"
                             src="https://docs.google.com/spreadsheets/d/1XLx4nSJni_5nSBg-YIgdjdQvE9efhqHWhHUpn4wznf4/preview?rm=minimal"
@@ -677,7 +670,7 @@
                     </div>
                 </div>
 
-                <!-- Paparan Excel Admin (Native Crisp 100% Width) -->
+                <!-- Paparan Excel Admin -->
                 <div id="admin-gsheet-wrapper" class="rounded-2xl overflow-hidden border border-slate-200 bg-white w-full">
                     <iframe id="admin-gsheet-iframe" 
                             src="https://docs.google.com/spreadsheets/d/1XLx4nSJni_5nSBg-YIgdjdQvE9efhqHWhHUpn4wznf4/edit?usp=sharing&widget=true&headers=false" 
@@ -863,7 +856,7 @@
                 </div>
             </div>
 
-            <!-- 4. Kod QR Borang Rasmi Makmal (Bahagian Bawah Sekali) -->
+            <!-- 4. Kod QR Borang Rasmi Makmal -->
             <div class="bg-white/95 rounded-3xl p-6 border border-purple-200 shadow-sm space-y-5">
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-100">
                     <div class="flex items-center gap-3">
@@ -1084,10 +1077,9 @@
     <script>
         const DAYS_LIST = ['ISNIN', 'SELASA', 'RABU', 'KHAMIS', 'JUMAAT'];
 
-        // Menghasilkan struktur slot jadual kosong bermula secara dinamik dari Isnin minggu semasa (tarikh terkini)
         function createEmptySchedule(weekNum = 1) {
             const today = new Date();
-            const dayOfWeek = today.getDay(); // 0 = Ahad, 1 = Isnin, ..., 6 = Sabtu
+            const dayOfWeek = today.getDay();
             const diffToMonday = dayOfWeek === 0 ? -6 : 1 - dayOfWeek;
 
             const baseDate = new Date(today);
@@ -1108,7 +1100,6 @@
             });
         }
 
-        // Simpanan data jadual interaktif dinamik (menyokong Minggu 1 hingga Minggu 16 mengikut GSheet)
         const MAX_WEEKS = 16;
         let currentActiveWeek = 1;
         const TIMETABLE_DATA = {};
@@ -1116,11 +1107,9 @@
             TIMETABLE_DATA[w] = { mkej1: createEmptySchedule(w), mkej2: createEmptySchedule(w) };
         }
 
-        // Pautan Google Sheets ID Rasmi
         const SHEET_ID = '1XLx4nSJni_5nSBg-YIgdjdQvE9efhqHWhHUpn4wznf4';
         const BOOKING_SHEET_ID = '1_lcBAVC_Eh7eAmmk6g-7SiLf-CF7jGIJhYtZbPN8M6o';
 
-        // Fungsi pembantu untuk mengesan sama ada nilai sel adalah tarikh
         function isDateValue(val) {
             if (!val) return false;
             const str = String(val).trim();
@@ -1130,7 +1119,6 @@
             return false;
         }
 
-        // Fungsi pemformatan tarikh pintar dari nilai sel Google Sheets
         function parseDateCell(val) {
             if (!val) return '-';
             const str = String(val).trim();
@@ -1146,378 +1134,6 @@
             return str;
         }
 
-        // Mengesan maklumat Sesi & Tarikh daripada baris-baris atas Google Sheets
-        function extractSessionInfo(rows) {
-            for (let i = 0; i < Math.min(rows.length, 12); i++) {
-                const r = rows[i];
-                if (!r || !r.c) continue;
-                const line = r.c.map(c => (c && (c.f || c.v) !== null) ? String(c.f || c.v).trim() : '').filter(Boolean).join(' ');
-                const upper = line.toUpperCase();
-                
-                if (upper.includes('SESI') || upper.includes('KUATKUASA') || upper.includes('JADUAL WAKTU')) {
-                    const labelSesi = document.getElementById('label-sesi-jadual');
-                    const badgeSesi = document.getElementById('badge-sesi-utama');
-                    if (labelSesi && line.length > 5) {
-                        labelSesi.innerText = line;
-                    }
-                    if (badgeSesi) {
-                        const match = line.match(/SESI\s*[^\s•,]+/i);
-                        if (match) badgeSesi.innerText = match[0];
-                    }
-                    break;
-                }
-            }
-        }
-
-        // Kaedah JSONP: Membaca tab helaian Google Sheets mengikut minggu & makmal aktif
-        function fetchSheetData(targetWeek = currentActiveWeek) {
-            const statusText = document.getElementById('sync-status-text');
-            const syncDot = document.getElementById('sync-dot');
-            if (statusText) statusText.innerText = `Menyegerak Minggu ${targetWeek}...`;
-            if (syncDot) syncDot.className = "w-2 h-2 rounded-full bg-amber-500 animate-pulse";
-
-            const weekTabCandidates = [
-                null,
-                'Sheet1',
-                `Minggu ${targetWeek}`,
-                `MINGGU ${targetWeek}`,
-                `M${targetWeek}`,
-                `Week ${targetWeek}`,
-                'MKEJ 1',
-                'MKEJ 2'
-            ];
-
-            weekTabCandidates.forEach(tabName => {
-                if (tabName === 'MKEJ 1') {
-                    loadSheetViaJsonp(tabName, 'handleMkej1Response', targetWeek);
-                } else if (tabName === 'MKEJ 2') {
-                    loadSheetViaJsonp(tabName, 'handleMkej2Response', targetWeek);
-                } else {
-                    loadSheetViaJsonp(tabName, 'handleGenericSheetResponse', targetWeek);
-                }
-            });
-        }
-
-        function loadSheetViaJsonp(sheetName, callbackName, weekNum = currentActiveWeek) {
-            const safeKey = (sheetName || 'default').replace(/[^a-zA-Z0-9]/g, '_');
-            const scriptId = `gviz-script-${callbackName}-${safeKey}-w${weekNum}`;
-            const oldScript = document.getElementById(scriptId);
-            if (oldScript) oldScript.remove();
-
-            const wrapperFnName = `${callbackName}_w${weekNum}_${safeKey}`;
-            window[wrapperFnName] = function(response) {
-                if (callbackName === 'handleMkej1Response') {
-                    handleMkej1Response(response, weekNum);
-                } else if (callbackName === 'handleMkej2Response') {
-                    handleMkej2Response(response, weekNum);
-                } else {
-                    handleGenericSheetResponse(response, weekNum, sheetName);
-                }
-            };
-
-            const script = document.createElement('script');
-            script.id = scriptId;
-            let url = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=responseHandler:${wrapperFnName}&t=${Date.now()}`;
-            if (sheetName) {
-                url += `&sheet=${encodeURIComponent(sheetName)}`;
-            }
-            script.src = url;
-            script.onerror = function() {
-                // Senyap jika nama tab helaian tersebut tiada dalam Google Sheets
-            };
-            document.body.appendChild(script);
-        }
-
-        // Pengendali Respons Helaian MKEJ 1
-        window.handleMkej1Response = function(response, weekNum = currentActiveWeek) {
-            if (response && response.table && response.table.rows && response.table.rows.length > 0) {
-                extractSessionInfo(response.table.rows);
-                parseFlexibleTable(response.table.rows, 'mkej1', weekNum);
-                finalizeSync();
-            }
-        };
-
-        // Pengendali Respons Helaian MKEJ 2
-        window.handleMkej2Response = function(response, weekNum = currentActiveWeek) {
-            if (response && response.table && response.table.rows && response.table.rows.length > 0) {
-                extractSessionInfo(response.table.rows);
-                parseFlexibleTable(response.table.rows, 'mkej2', weekNum);
-                finalizeSync();
-            }
-        };
-
-        // Pengendali Respons Helaian Umum / Mingguan
-        window.handleGenericSheetResponse = function(response, weekNum = currentActiveWeek, sheetName = null) {
-            if (response && response.table && response.table.rows && response.table.rows.length > 0) {
-                extractSessionInfo(response.table.rows);
-                parseCombinedOrSingleSheet(response.table.rows, weekNum, sheetName);
-                finalizeSync();
-            }
-        };
-
-        // Memastikan slot minggu sentiasa wujud jika GSheet mempunyai minggu lebih tinggi
-        function ensureWeekBucket(weekNum) {
-            if (!TIMETABLE_DATA[weekNum]) {
-                TIMETABLE_DATA[weekNum] = {
-                    mkej1: createEmptySchedule(weekNum),
-                    mkej2: createEmptySchedule(weekNum)
-                };
-            }
-            return TIMETABLE_DATA[weekNum];
-        }
-
-        // Jana butang pil minggu atas & bar tab Google Sheets di bawah secara dinamik
-        function initWeekTabsUI(totalWeeks = MAX_WEEKS) {
-            const topContainer = document.getElementById('week-selector-container');
-            const bottomContainer = document.getElementById('gsheet-bottom-tabs-container');
-
-            if (topContainer) {
-                let topHtml = '';
-                for (let w = 1; w <= totalWeeks; w++) {
-                    const isActive = w === currentActiveWeek;
-                    const cls = isActive
-                        ? 'week-pill px-3.5 py-2 rounded-2xl text-xs font-extrabold bg-purple-600 text-white shadow-xs shrink-0 transition'
-                        : 'week-pill px-3.5 py-2 rounded-2xl text-xs font-extrabold bg-slate-100 text-slate-600 hover:bg-purple-50 shrink-0 transition';
-                    topHtml += `<button id="week-btn-${w}" onclick="selectWeek(${w})" class="${cls}">Minggu ${w}</button>`;
-                }
-                topContainer.innerHTML = topHtml;
-            }
-
-            if (bottomContainer) {
-                let bottomHtml = `<span class="px-2.5 py-1 text-slate-400 text-xs shrink-0" title="Tab Helaian Google Sheets"><i class="fa-solid fa-bars"></i></span>`;
-                for (let w = 1; w <= totalWeeks; w++) {
-                    const isActive = w === currentActiveWeek;
-                    if (isActive) {
-                        bottomHtml += `<button onclick="selectWeek(${w})" id="gsheet-tab-${w}" class="gsheet-bottom-tab px-3.5 py-1.5 rounded-t-xl rounded-b-lg bg-white text-emerald-700 font-extrabold text-[11px] shadow-xs border-b-2 border-emerald-500 flex items-center gap-1.5 transition shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span><span>Minggu ${w}</span></button>`;
-                    } else {
-                        bottomHtml += `<button onclick="selectWeek(${w})" id="gsheet-tab-${w}" class="gsheet-bottom-tab px-3.5 py-1.5 rounded-t-xl rounded-b-lg text-slate-600 hover:bg-white/70 font-bold text-[11px] flex items-center gap-1.5 transition shrink-0"><span>Minggu ${w}</span></button>`;
-                    }
-                }
-                bottomContainer.innerHTML = bottomHtml;
-            }
-        }
-
-        function finalizeSync() {
-            renderTimetable(currentActiveWeek);
-            const statusText = document.getElementById('sync-status-text');
-            const syncDot = document.getElementById('sync-dot');
-            const timeNow = new Date().toLocaleTimeString('ms-MY', { hour: '2-digit', minute: '2-digit' });
-            if (statusText) statusText.innerText = `Terkini (${timeNow})`;
-            if (syncDot) syncDot.className = "w-2 h-2 rounded-full bg-emerald-500 animate-pulse";
-        }
-
-        // Fungsi pintar mengekstrak sel daripada satu baris Google Sheets
-        function extractRowValues(r) {
-            if (!r || !r.c) return [];
-            return r.c.map(cell => {
-                if (!cell) return '';
-                const v = (cell.f !== undefined && cell.f !== null) ? cell.f : cell.v;
-                return (v !== null && v !== undefined) ? String(v).trim() : '';
-            });
-        }
-
-        // Peta Lajur Berdasarkan Header Masa Sebenar Excel (Auto Detect Column Mapping)
-        function detectHeaderSlotMapping(rows) {
-            const map = { s1: -1, s2: -1, s3: -1, s4: -1, s5: -1, s6: -1, s7: -1, s8: -1 };
-            
-            for (let i = 0; i < Math.min(rows.length, 20); i++) {
-                const vals = extractRowValues(rows[i]);
-                vals.forEach((txt, cIdx) => {
-                    const str = txt.replace(/\s+/g, '').toLowerCase();
-                    if (str.includes('8.00-9.00') || str.includes('8:00-9:00') || str === '8.00' || str === '1') map.s1 = cIdx;
-                    else if (str.includes('9.00-10.00') || str.includes('9:00-10:00') || str === '9.00' || str === '2') map.s2 = cIdx;
-                    else if (str.includes('10.15-11.15') || str.includes('10:15-11:15') || str === '10.15' || str === '3') map.s3 = cIdx;
-                    else if (str.includes('11.15-12.15') || str.includes('11:15-12:15') || str === '11.15' || str === '4') map.s4 = cIdx;
-                    else if (str.includes('12.15-1.15') || str.includes('12:15-1:15') || str === '12.15' || str === '5') map.s5 = cIdx;
-                    else if (str.includes('2.15-3.15') || str.includes('2:15-3:15') || str === '2.15' || str === '6') map.s6 = cIdx;
-                    else if (str.includes('3.15-4.15') || str.includes('3:15-4:15') || str === '3.15' || str === '7') map.s7 = cIdx;
-                    else if (str.includes('4.15-5.15') || str.includes('4:15-5:15') || str === '4.15' || str === '8') map.s8 = cIdx;
-                });
-            }
-            return map;
-        }
-
-        // Menghurai jadual fleksibel untuk makmal tertentu
-        function parseFlexibleTable(rows, labKey, targetWeek = currentActiveWeek) {
-            const verticalBreakLetters = ['R', 'E', 'H', 'A', 'T', 'B', 'K'];
-            const headerMap = detectHeaderSlotMapping(rows);
-            const bucket = ensureWeekBucket(targetWeek);
-
-            rows.forEach(r => {
-                const vals = extractRowValues(r);
-                if (vals.length === 0) return;
-
-                let dayIdx = -1;
-                let dayColIndex = -1;
-
-                for (let c = 0; c < Math.min(vals.length, 4); c++) {
-                    const upper = (vals[c] || '').toUpperCase();
-                    const found = DAYS_LIST.findIndex(d => upper === d || upper.startsWith(d));
-                    if (found !== -1) {
-                        dayIdx = found;
-                        dayColIndex = c;
-                        break;
-                    }
-                }
-
-                if (dayIdx !== -1) {
-                    let foundTarikh = '-';
-                    let dateColIndex = -1;
-
-                    for (let c = dayColIndex + 1; c < Math.min(vals.length, dayColIndex + 4); c++) {
-                        if (vals[c] && isDateValue(vals[c])) {
-                            foundTarikh = parseDateCell(vals[c]);
-                            dateColIndex = c;
-                            break;
-                        }
-                    }
-
-                    const targetRow = bucket[labKey][dayIdx];
-                    if (!targetRow) return;
-
-                    if (foundTarikh !== '-') {
-                        targetRow.tarikh = foundTarikh;
-                    }
-
-                    let usedHeaderMapping = false;
-                    for (let s = 1; s <= 8; s++) {
-                        const targetCol = headerMap['s' + s];
-                        if (targetCol !== undefined && targetCol !== -1 && targetCol < vals.length) {
-                            usedHeaderMapping = true;
-                            const cellVal = vals[targetCol];
-                            const upper = (cellVal || '').toUpperCase();
-                            if (upper === 'REHAT' || upper === 'BREAK' || verticalBreakLetters.includes(upper)) {
-                                targetRow['s' + s] = '-';
-                            } else {
-                                targetRow['s' + s] = (cellVal && cellVal !== '') ? cellVal : '-';
-                            }
-                        }
-                    }
-
-                    if (!usedHeaderMapping) {
-                        const startCol = (dateColIndex !== -1 ? dateColIndex : dayColIndex) + 1;
-                        let currentSlot = 1;
-
-                        for (let c = startCol; c < vals.length && currentSlot <= 8; c++) {
-                            const cellVal = vals[c];
-                            const upper = (cellVal || '').toUpperCase();
-
-                            if (upper === 'REHAT' || upper === 'BREAK' || verticalBreakLetters.includes(upper)) {
-                                continue;
-                            }
-
-                            targetRow['s' + currentSlot] = (cellVal && cellVal !== '') ? cellVal : '-';
-                            currentSlot++;
-                        }
-                    }
-                }
-            });
-        }
-
-        // Menghurai jika admin letakkan jadual dalam lembaran gabungan atau mengikut tab Minggu
-        function parseCombinedOrSingleSheet(rows, targetWeek = currentActiveWeek, sheetName = null) {
-            let activeLab = 'mkej1';
-            let activeWeekCursor = targetWeek;
-            const verticalBreakLetters = ['R', 'E', 'H', 'A', 'T', 'B', 'K'];
-            const headerMap = detectHeaderSlotMapping(rows);
-
-            // Jika nama tab Google Sheets secara spesifik merujuk kepada Minggu tertentu, kunci kepada minggu tersebut
-            const isExplicitWeekTab = sheetName && /MINGGU|WEEK|^M\d+$/i.test(sheetName);
-
-            rows.forEach(r => {
-                const vals = extractRowValues(r);
-                if (vals.length === 0) return;
-
-                const fullRowText = vals.join(' ').toUpperCase();
-
-                // Kesan penanda Minggu (1 hingga 16) dalam lembaran jika bukan tab minggu khusus
-                if (!isExplicitWeekTab) {
-                    const weekMatch = fullRowText.match(/MINGGU\s*(\d{1,2})/);
-                    if (weekMatch) {
-                        const detectedWeek = parseInt(weekMatch[1], 10);
-                        if (detectedWeek >= 1 && detectedWeek <= 20) {
-                            activeWeekCursor = detectedWeek;
-                            ensureWeekBucket(detectedWeek);
-                        }
-                    }
-                }
-
-                if (fullRowText.includes('MKEJ 2') || fullRowText.includes('MAKMAL 2') || fullRowText.includes('KEJURUTERAAN 2')) {
-                    activeLab = 'mkej2';
-                    return;
-                } else if (fullRowText.includes('MKEJ 1') || fullRowText.includes('MAKMAL 1') || fullRowText.includes('KEJURUTERAAN 1')) {
-                    activeLab = 'mkej1';
-                    return;
-                }
-
-                let dayIdx = -1;
-                let dayColIndex = -1;
-                for (let c = 0; c < Math.min(vals.length, 4); c++) {
-                    const upper = (vals[c] || '').toUpperCase();
-                    const found = DAYS_LIST.findIndex(d => upper === d || upper.startsWith(d));
-                    if (found !== -1) {
-                        dayIdx = found;
-                        dayColIndex = c;
-                        break;
-                    }
-                }
-
-                if (dayIdx !== -1) {
-                    let foundTarikh = '-';
-                    let dateColIndex = -1;
-
-                    for (let c = dayColIndex + 1; c < Math.min(vals.length, dayColIndex + 4); c++) {
-                        if (vals[c] && isDateValue(vals[c])) {
-                            foundTarikh = parseDateCell(vals[c]);
-                            dateColIndex = c;
-                            break;
-                        }
-                    }
-
-                    const weekBucket = ensureWeekBucket(activeWeekCursor);
-                    const targetRow = weekBucket ? weekBucket[activeLab][dayIdx] : null;
-                    if (!targetRow) return;
-
-                    if (foundTarikh !== '-') {
-                        targetRow.tarikh = foundTarikh;
-                    }
-
-                    let usedHeaderMapping = false;
-                    for (let s = 1; s <= 8; s++) {
-                        const targetCol = headerMap['s' + s];
-                        if (targetCol !== undefined && targetCol !== -1 && targetCol < vals.length) {
-                            usedHeaderMapping = true;
-                            const cellVal = vals[targetCol];
-                            const upper = (cellVal || '').toUpperCase();
-                            if (upper === 'REHAT' || upper === 'BREAK' || verticalBreakLetters.includes(upper)) {
-                                targetRow['s' + s] = '-';
-                            } else {
-                                targetRow['s' + s] = (cellVal && cellVal !== '') ? cellVal : '-';
-                            }
-                        }
-                    }
-
-                    if (!usedHeaderMapping) {
-                        const startCol = (dateColIndex !== -1 ? dateColIndex : dayColIndex) + 1;
-                        let currentSlot = 1;
-
-                        for (let c = startCol; c < vals.length && currentSlot <= 8; c++) {
-                            const cellVal = vals[c];
-                            const upper = (cellVal || '').toUpperCase();
-
-                            if (upper === 'REHAT' || upper === 'BREAK' || verticalBreakLetters.includes(upper)) {
-                                continue;
-                            }
-
-                            targetRow['s' + currentSlot] = (cellVal && cellVal !== '') ? cellVal : '-';
-                            currentSlot++;
-                        }
-                    }
-                }
-            });
-        }
-
-        // Muat semula iframe Google Sheets jadual supaya sentiasa memaparkan perubahan terkini
         function reloadUserTimetableEmbed() {
             const iframe = document.getElementById('user-gsheet-timetable-iframe');
             const statusText = document.getElementById('sync-status-text');
@@ -1531,7 +1147,6 @@
             }, 800);
         }
 
-        // Muat semula iframe Google Sheets Admin
         function reloadAdminTimetableEmbed() {
             const iframe = document.getElementById('admin-gsheet-iframe');
             if (iframe) {
@@ -1539,7 +1154,6 @@
             }
         }
 
-        // Data Gambar Makmal (Pautan Rasmi Google Drive)
         const DEFAULT_LAB_IMAGES = [
             { title: "MKEJ 1 • Bahagian Depan (Papan Putih & Meja Pensyarah)", url: "https://lh3.googleusercontent.com/d/1juywMPcBanqtfwnJCFNh9kFHDNJHzMFJ=w1200" },
             { title: "MKEJ 1 • Bahagian Belakang (SAFETY FIRST & Papan Kenyataan)", url: "https://lh3.googleusercontent.com/d/1GneFPRaBJYQ4TXJfaQtesoJDY_WplPSd=w1200" },
@@ -1549,7 +1163,6 @@
 
         let LAB_IMAGES = JSON.parse(JSON.stringify(DEFAULT_LAB_IMAGES));
 
-        // Muat gambar yang telah disimpan oleh Admin dari localStorage
         function loadSavedLabImages() {
             try {
                 const saved = localStorage.getItem('emakmal_jmsk_lab_images');
@@ -1565,7 +1178,6 @@
             syncLabImagesToUI();
         }
 
-        // Kemaskini paparan gambar pada halaman Utama dan pratonton Admin
         function syncLabImagesToUI() {
             LAB_IMAGES.forEach((item, idx) => {
                 const mainImg = document.getElementById('lab-img-' + idx);
@@ -1575,89 +1187,9 @@
             });
         }
 
-        // Papar notifikasi kemas kini gambar
-        function showGalleryNotice(msg) {
-            const box = document.getElementById('gallery-save-notice');
-            const text = document.getElementById('gallery-save-text');
-            if (box && text) {
-                text.innerText = msg;
-                box.classList.remove('hidden');
-                setTimeout(() => box.classList.add('hidden'), 4000);
-            }
-        }
-
-        // Muat naik fail gambar terus dari komputer / telefon
-        function handleLabImageUpload(index, event) {
-            const file = event.target.files[0];
-            if (!file) return;
-
-            const reader = new FileReader();
-            reader.onload = function(e) {
-                const img = new Image();
-                img.onload = function() {
-                    const canvas = document.createElement('canvas');
-                    const maxWidth = 1000;
-                    const scale = Math.min(1, maxWidth / img.width);
-                    canvas.width = img.width * scale;
-                    canvas.height = img.height * scale;
-
-                    const ctx = canvas.getContext('2d');
-                    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-
-                    const compressedDataUrl = canvas.toDataURL('image/jpeg', 0.82);
-                    LAB_IMAGES[index].url = compressedDataUrl;
-
-                    try {
-                        localStorage.setItem('emakmal_jmsk_lab_images', JSON.stringify(LAB_IMAGES));
-                    } catch (err) {
-                        console.warn('Ruang simpanan pelayar penuh:', err);
-                    }
-
-                    syncLabImagesToUI();
-                    showGalleryNotice(`Gambar Slot ${index + 1} berjaya dimuat naik dan ditukar pada halaman Utama!`);
-                };
-                img.src = e.target.result;
-            };
-            reader.readAsDataURL(file);
-        }
-
-        // Simpan gambar melalui pautan URL
-        function applyLabImageUrl(index) {
-            const input = document.getElementById('admin-url-' + index);
-            if (!input) return;
-            let url = input.value.trim();
-            if (!url) return;
-
-            const driveMatch = url.match(/\/d\/([a-zA-Z0-9_-]+)/);
-            if (url.includes('drive.google.com') && driveMatch) {
-                url = `https://lh3.googleusercontent.com/d/${driveMatch[1]}=w1000`;
-            }
-
-            LAB_IMAGES[index].url = url;
-            try {
-                localStorage.setItem('emakmal_jmsk_lab_images', JSON.stringify(LAB_IMAGES));
-            } catch (err) {
-                console.warn('Gagal menyimpan URL:', err);
-            }
-
-            syncLabImagesToUI();
-            input.value = '';
-            showGalleryNotice(`Pautan gambar Slot ${index + 1} berjaya dikemas kini!`);
-        }
-
-        // Set semula kepada gambar asal
-        function resetLabImages() {
-            LAB_IMAGES = JSON.parse(JSON.stringify(DEFAULT_LAB_IMAGES));
-            localStorage.removeItem('emakmal_jmsk_lab_images');
-            syncLabImagesToUI();
-            showGalleryNotice('Semua gambar ruang makmal telah dikembalikan kepada tetapan asal.');
-        }
-
-        // Kawalan Pengesahan Log Masuk Admin
         const ADMIN_PASSWORD = 'admin2026';
         let isAdminAuthenticated = false;
 
-        // Fungsi Tukar Tab (Dengan Sekatan Log Masuk untuk Tab Pengurusan Makmal)
         function switchTab(tabId) {
             if (tabId === 'pengurusan' && !isAdminAuthenticated) {
                 openAdminLoginModal();
@@ -1684,7 +1216,6 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
-        // Buka Popup Log Masuk Admin
         function openAdminLoginModal() {
             const modal = document.getElementById('admin-login-modal');
             const input = document.getElementById('admin-password-input');
@@ -1697,13 +1228,11 @@
             }
         }
 
-        // Tutup Popup Log Masuk Admin
         function closeAdminLoginModal() {
             const modal = document.getElementById('admin-login-modal');
             if (modal) modal.classList.add('hidden');
         }
 
-        // Papar / Sembunyi Kata Laluan
         function toggleAdminPasswordVisibility() {
             const input = document.getElementById('admin-password-input');
             const icon = document.getElementById('admin-eye-icon');
@@ -1717,7 +1246,6 @@
             }
         }
 
-        // Sahkan Kata Laluan Admin
         function handleAdminLogin(e) {
             e.preventDefault();
             const input = document.getElementById('admin-password-input');
@@ -1736,109 +1264,6 @@
             }
         }
 
-        // Tukar Paparan Makmal (MKEJ 1 atau MKEJ 2)
-        function selectLabView(labKey) {
-            const card1 = document.getElementById('card-timetable-mkej1');
-            const card2 = document.getElementById('card-timetable-mkej2');
-            const btn1 = document.getElementById('view-lab-btn-mkej1');
-            const btn2 = document.getElementById('view-lab-btn-mkej2');
-
-            if (labKey === 'mkej1') {
-                if (card1) card1.classList.remove('hidden');
-                if (card2) card2.classList.add('hidden');
-                if (btn1) {
-                    btn1.className = "px-4 py-1.5 rounded-xl text-xs font-extrabold bg-purple-600 text-white shadow-xs transition flex items-center gap-1.5";
-                    btn1.innerHTML = `<span class="w-2 h-2 rounded-full bg-white"></span><span>MKEJ 1</span>`;
-                }
-                if (btn2) {
-                    btn2.className = "px-4 py-1.5 rounded-xl text-xs font-extrabold text-slate-600 hover:text-indigo-700 transition flex items-center gap-1.5";
-                    btn2.innerHTML = `<span class="w-2 h-2 rounded-full bg-indigo-500"></span><span>MKEJ 2</span>`;
-                }
-            } else {
-                if (card1) card1.classList.add('hidden');
-                if (card2) card2.classList.remove('hidden');
-                if (btn1) {
-                    btn1.className = "px-4 py-1.5 rounded-xl text-xs font-extrabold text-slate-600 hover:text-purple-700 transition flex items-center gap-1.5";
-                    btn1.innerHTML = `<span class="w-2 h-2 rounded-full bg-purple-500"></span><span>MKEJ 1</span>`;
-                }
-                if (btn2) {
-                    btn2.className = "px-4 py-1.5 rounded-xl text-xs font-extrabold bg-indigo-600 text-white shadow-xs transition flex items-center gap-1.5";
-                    btn2.innerHTML = `<span class="w-2 h-2 rounded-full bg-white"></span><span>MKEJ 2</span>`;
-                }
-            }
-        }
-
-        // Format paparan sel
-        function formatCell(content) {
-            if (!content || content === '-') {
-                return `<span class="text-slate-300 font-bold">-</span>`;
-            }
-            return `<span class="inline-block px-2 py-1 rounded-lg bg-purple-100 text-purple-800 font-extrabold text-[11px] shadow-2xs">${content}</span>`;
-        }
-
-        // Render Jadual Bagi MKEJ 1 dan MKEJ 2
-        function renderTimetable(weekNum) {
-            const tbody1 = document.getElementById('timetable-body-mkej1');
-            const tbody2 = document.getElementById('timetable-body-mkej2');
-            
-            const currentWeek = TIMETABLE_DATA[weekNum] || TIMETABLE_DATA[1];
-            const data1 = currentWeek.mkej1 || [];
-            const data2 = currentWeek.mkej2 || [];
-
-            if (tbody1) {
-                tbody1.innerHTML = '';
-                data1.forEach(row => {
-                    const tr = document.createElement('tr');
-                    tr.className = "hover:bg-purple-50/40 transition";
-                    tr.innerHTML = `
-                        <td class="p-3 font-extrabold text-slate-800 bg-slate-50/60">${row.hari}</td>
-                        <td class="p-3 text-slate-500 font-semibold">${row.tarikh}</td>
-                        <td class="p-2 timetable-cell">${formatCell(row.s1)}</td>
-                        <td class="p-2 timetable-cell">${formatCell(row.s2)}</td>
-                        <td class="p-2 bg-amber-50/60 text-amber-800 font-extrabold text-[11px] tracking-wider">REHAT</td>
-                        <td class="p-2 timetable-cell">${formatCell(row.s3)}</td>
-                        <td class="p-2 timetable-cell">${formatCell(row.s4)}</td>
-                        <td class="p-2 timetable-cell">${formatCell(row.s5)}</td>
-                        <td class="p-2 bg-emerald-50/60 text-emerald-800 font-extrabold text-[11px] tracking-wider">REHAT</td>
-                        <td class="p-2 timetable-cell">${formatCell(row.s6)}</td>
-                        <td class="p-2 timetable-cell">${formatCell(row.s7)}</td>
-                        <td class="p-2 timetable-cell">${formatCell(row.s8)}</td>
-                    `;
-                    tbody1.appendChild(tr);
-                });
-            }
-
-            if (tbody2) {
-                tbody2.innerHTML = '';
-                data2.forEach(row => {
-                    const tr = document.createElement('tr');
-                    tr.className = "hover:bg-indigo-50/40 transition";
-                    tr.innerHTML = `
-                        <td class="p-3 font-extrabold text-slate-800 bg-slate-50/60">${row.hari}</td>
-                        <td class="p-3 text-slate-500 font-semibold">${row.tarikh}</td>
-                        <td class="p-2 timetable-cell">${formatCell(row.s1)}</td>
-                        <td class="p-2 timetable-cell">${formatCell(row.s2)}</td>
-                        <td class="p-2 bg-amber-50/60 text-amber-800 font-extrabold text-[11px] tracking-wider">REHAT</td>
-                        <td class="p-2 timetable-cell">${formatCell(row.s3)}</td>
-                        <td class="p-2 timetable-cell">${formatCell(row.s4)}</td>
-                        <td class="p-2 timetable-cell">${formatCell(row.s5)}</td>
-                        <td class="p-2 bg-emerald-50/60 text-emerald-800 font-extrabold text-[11px] tracking-wider">REHAT</td>
-                        <td class="p-2 timetable-cell">${formatCell(row.s6)}</td>
-                        <td class="p-2 timetable-cell">${formatCell(row.s7)}</td>
-                        <td class="p-2 timetable-cell">${formatCell(row.s8)}</td>
-                    `;
-                    tbody2.appendChild(tr);
-                });
-            }
-        }
-
-        // Scroll to Timetable
-        function scrollToTimetable() {
-            const el = document.getElementById('timetable-section');
-            if (el) el.scrollIntoView({ behavior: 'smooth' });
-        }
-
-        // Modal Kontak Pegawai (WhatsApp)
         function openContactModal() {
             document.getElementById('contact-modal').classList.remove('hidden');
         }
@@ -1859,7 +1284,6 @@
             closeContactModal();
         }
 
-        // Lightbox Foto
         function openLightbox(index) {
             const data = LAB_IMAGES[index];
             if (!data) return;
@@ -1867,47 +1291,22 @@
             document.getElementById('lightbox-caption').innerText = data.title;
             document.getElementById('lightbox-modal').classList.remove('hidden');
         }
+        function openSopLightbox() {
+            const sopImg = document.getElementById('sop-poster-img');
+            if (!sopImg) return;
+            document.getElementById('lightbox-image').src = sopImg.src;
+            document.getElementById('lightbox-caption').innerText = 'Prosedur Operasi Standard (SOP) Am Keselamatan dan Kesihatan di Bengkel/Makmal - Politeknik Port Dickson';
+            document.getElementById('lightbox-modal').classList.remove('hidden');
+        }
         function closeLightbox() {
             document.getElementById('lightbox-modal').classList.add('hidden');
         }
 
-        // Log Keluar Pentadbir
         function logoutAdmin() {
             isAdminAuthenticated = false;
             switchTab('utama');
         }
 
-        // Muat Turun Imej Kod QR (PNG Resolusi Tinggi 600x600)
-        async function downloadQrCode(formUrl, filename, btnEl) {
-            const originalHtml = btnEl ? btnEl.innerHTML : '';
-            if (btnEl) {
-                btnEl.disabled = true;
-                btnEl.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i><span>Memuat Turun...</span>';
-            }
-            const qrApiUrl = `https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=16&format=png&data=${encodeURIComponent(formUrl)}`;
-            try {
-                const response = await fetch(qrApiUrl);
-                if (!response.ok) throw new Error('Gagal memuat turun fail QR');
-                const blob = await response.blob();
-                const blobUrl = URL.createObjectURL(blob);
-                const link = document.createElement('a');
-                link.href = blobUrl;
-                link.download = filename;
-                document.body.appendChild(link);
-                link.click();
-                document.body.removeChild(link);
-                setTimeout(() => URL.revokeObjectURL(blobUrl), 2000);
-            } catch (err) {
-                window.open(qrApiUrl, '_blank');
-            } finally {
-                if (btnEl) {
-                    btnEl.disabled = false;
-                    btnEl.innerHTML = originalHtml;
-                }
-            }
-        }
-
-        // Tarik data permohonan baharu (Baru Mohon) daripada Google Sheets Permohonan
         function fetchNewBookings() {
             const tbody = document.getElementById('admin-new-bookings-body');
             const badge = document.getElementById('new-bookings-badge');
@@ -1928,7 +1327,6 @@
             document.body.appendChild(script);
         }
 
-        // Pengendali respons untuk menapis hanya permohonan yang BARU MOHON / BELUM DILULUSKAN
         window.handleNewBookingsResponse = function(response) {
             const tbody = document.getElementById('admin-new-bookings-body');
             const badge = document.getElementById('new-bookings-badge');
@@ -2059,7 +1457,6 @@
             });
         };
 
-        // Pengurusan 3 Kategori Tambahan (Penggunaan Alatan Amali, Pinjaman Alatan, Aduan Kerosakan)
         const CATEGORY_KEYS = ['amali', 'pinjaman', 'aduan'];
         const DEFAULT_CATEGORY_SHEETS = {
             amali: 'https://docs.google.com/spreadsheets/d/16JcPAShumGeMmdZ21VjYyF7x6N8h_F6EYS0YHQ6d8FU/edit?usp=sharing',
@@ -2200,7 +1597,6 @@
             });
         }
 
-        // Fungsi Muat Turun QR Berserta Tajuk Rasmi di Bahagian Atas Imej
         function downloadQrWithTitle(formUrl, formTitle, fileName, accentColor = '#6D28D9') {
             const qrApiUrl = `https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=16&data=${encodeURIComponent(formUrl)}`;
             const qrImage = new Image();
@@ -2215,7 +1611,6 @@
                 const tCtx = tempCanvas.getContext('2d');
                 tCtx.font = '800 30px "Plus Jakarta Sans", Arial, sans-serif';
 
-                // Pecahkan tajuk panjang kepada beberapa baris agar kemas di bahagian atas QR
                 const words = formTitle.toUpperCase().split(' ');
                 const titleLines = [];
                 let currentLine = '';
@@ -2241,43 +1636,35 @@
                 canvas.height = canvasHeight;
                 const ctx = canvas.getContext('2d');
 
-                // Latar belakang putih bersih
                 ctx.fillStyle = '#FFFFFF';
                 ctx.fillRect(0, 0, canvasWidth, canvasHeight);
 
-                // Bingkai luar kemas
                 ctx.strokeStyle = '#E2E8F0';
                 ctx.lineWidth = 4;
                 ctx.strokeRect(16, 16, canvasWidth - 32, canvasHeight - 32);
 
-                // Jalur warna tema di bahagian paling atas
                 ctx.fillStyle = accentColor;
                 ctx.fillRect(16, 16, canvasWidth - 32, 14);
 
-                // Sub-tajuk Jabatan di atas tajuk borang
                 ctx.fillStyle = accentColor;
                 ctx.font = '700 18px "Plus Jakarta Sans", Arial, sans-serif';
                 ctx.textAlign = 'center';
                 ctx.fillText('e-MAKMAL JMSK • POLITEKNIK PORT DICKSON', canvasWidth / 2, padding + 20);
 
-                // Tajuk Utama Borang di bahagian atas QR
                 ctx.fillStyle = '#0F172A';
                 ctx.font = '800 30px "Plus Jakarta Sans", Arial, sans-serif';
                 titleLines.forEach((line, idx) => {
                     ctx.fillText(line, canvasWidth / 2, padding + 64 + (idx * lineHeight));
                 });
 
-                // Lukis Imej Kod QR di bawah tajuk
                 const qrX = (canvasWidth - qrDrawSize) / 2;
                 const qrY = padding + titleBlockHeight;
                 ctx.drawImage(qrImage, qrX, qrY, qrDrawSize, qrDrawSize);
 
-                // Nota imbasan di bahagian bawah
                 ctx.fillStyle = '#64748B';
                 ctx.font = '600 18px "Plus Jakarta Sans", Arial, sans-serif';
                 ctx.fillText('Sila imbas kod QR di atas untuk mengisi borang', canvasWidth / 2, qrY + qrDrawSize + 30);
 
-                // Cetuskan muat turun fail PNG
                 canvas.toBlob(function (blob) {
                     if (!blob) return;
                     const blobUrl = URL.createObjectURL(blob);
@@ -2298,84 +1685,16 @@
             qrImage.src = qrApiUrl;
         }
 
-        // Mulakan jadual pada muat turun pertama
         window.onload = function() {
             loadSavedLabImages();
             fetchNewBookings();
             loadSavedCategoryLinks();
 
-            // Auto-refresh setiap 60 saat supaya sebarang pengemaskinian oleh admin ditarik secara automatik
             setInterval(() => {
                 fetchNewBookings();
                 CATEGORY_KEYS.forEach(key => fetchCategorySheet(key));
             }, 60000);
         };
-
-        // =========================================================================
-        // LAPISAN KESELAMATAN: PERLINDUNGAN KOD SUMBER & ANTI-INSPECT
-        // =========================================================================
-        (function initSourceProtection() {
-            // 1. Halang Klik Kanan (Context Menu)
-            document.addEventListener('contextmenu', function (e) {
-                e.preventDefault();
-                return false;
-            });
-
-            // 2. Halang Salin (Copy), Potong (Cut) & Seret (Drag)
-            ['copy', 'cut', 'dragstart'].forEach(function (evt) {
-                document.addEventListener(evt, function (e) {
-                    const tag = (e.target && e.target.tagName) ? e.target.tagName.toUpperCase() : '';
-                    if (tag !== 'INPUT' && tag !== 'TEXTAREA') {
-                        e.preventDefault();
-                        return false;
-                    }
-                });
-            });
-
-            // 3. Halang Pintasan Papan Kekunci (F12, Ctrl+U, Ctrl+S, Ctrl+Shift+I/J/C, Cmd+Option+I/J/C/U)
-            document.addEventListener('keydown', function (e) {
-                const key = (e.key || '').toUpperCase();
-                const isCtrlOrCmd = e.ctrlKey || e.metaKey;
-
-                // F12
-                if (e.key === 'F12' || e.keyCode === 123) {
-                    e.preventDefault();
-                    return false;
-                }
-
-                // Ctrl+Shift+I / J / C atau Cmd+Option+I / J / C
-                if (isCtrlOrCmd && (e.shiftKey || e.altKey) && ['I', 'J', 'C', 'K'].includes(key)) {
-                    e.preventDefault();
-                    return false;
-                }
-
-                // Ctrl+U (View Source), Ctrl+S (Save Page), Ctrl+P (Print)
-                if (isCtrlOrCmd && ['U', 'S', 'P'].includes(key)) {
-                    e.preventDefault();
-                    return false;
-                }
-            });
-
-            // 4. Bersihkan Console & Kaburkan Paparan Jika DevTools Dikesan Terbuka
-            let devtoolsOpen = false;
-            const threshold = 165;
-            setInterval(function () {
-                const widthDiff = window.outerWidth - window.innerWidth > threshold;
-                const heightDiff = window.outerHeight - window.innerHeight > threshold;
-                if (widthDiff || heightDiff) {
-                    if (!devtoolsOpen) {
-                        devtoolsOpen = true;
-                        document.body.style.filter = 'blur(12px)';
-                        document.body.style.pointerEvents = 'none';
-                        if (typeof console.clear === 'function') console.clear();
-                    }
-                } else if (devtoolsOpen) {
-                    devtoolsOpen = false;
-                    document.body.style.filter = '';
-                    document.body.style.pointerEvents = '';
-                }
-            }, 800);
-        })();
     </script>
 </body>
 </html>
